@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGUAPEY "Centro de Medicina Integral"</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+
+<body>
+    <header>
+        <div class="logo">     
+        <img src="img/logo png.png" width="100">
+        </div>
+        <div class="fechaHora">
+        <p id="fechaHora"></p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="holder">
+        <ul>
+            <li><a class="activo" href="index.html">Home</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="especialidades.html">Especialidades</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+        </div>
+    </nav>
+
+
+
+  <main class="holder">
+
+   
+<div style="display: flex; align-items: center; justify-content: center;">
+
+  
+  <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/profes.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/lugar.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/pesas.png" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+       
+</div>
+
+</main>
+
+        <div class="parrafo">
+            
+                <h1>¡BIENVENIDO A VITAL FITNESS! </h1>
+                <p><h3>
+Nos alegra que formes parte de nuestra comunidad dedicada al bienestar y la superación personal. Aquí encontrarás un espacio moderno, equipado con tecnología de punta y acompañado por entrenadores profesionales que te guiarán en cada paso de tu camino. Nuestro objetivo es ayudarte a alcanzar tus metas, mantenerte motivado y disfrutar del proceso. 
+Tu transformación comienza hoy… y comienza en Vital Fitness.</h3></p>
+           
+
+          </div>
+           
+    
+
+
+
+
+    <script>
+    function mostrarFechaHora() {
+      const ahora = new Date();
+      const opciones = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit' };
+      document.getElementById("fechaHora").innerHTML = ahora.toLocaleDateString('es-AR', opciones);
+    }
+
+    mostrarFechaHora();
+    setInterval(mostrarFechaHora, 60000); // actualiza cada minuto
+  </script>
+
+    <footer>
+        <p>Diseñado por Lopez Angela y Diaz Johana -&copy;2025</p>
+    </footer>
+
+<script src="js/bootstrap.bundle.min.js" ></script>
+</body>
+</html>

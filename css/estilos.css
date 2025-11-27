@@ -1,0 +1,301 @@
+body{
+    font-family:'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+      background-color: black;
+}
+
+header{
+  
+    width:auto;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(0, 255, 8);
+    padding: 50px 0;
+}
+
+
+
+.fechaHora {
+text-align: right;
+position: absolute;
+
+}
+
+
+header h1{
+   
+    color: white;
+    font-size: 40px;
+    font-weight: 100;
+    font-style:italic;
+    text-align: center;
+    bottom: 35px;
+    margin-left: 10px;
+  
+}
+
+nav{
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li{
+    flex-grow: 1;
+}
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    padding: 3px 6px;
+    display: block;
+    text-align: center;
+}
+
+nav ul li a:hover{
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+footer{
+    background-color: rgb(0, 255, 8);
+    clear: both;
+    color: white;
+    text-align: center;
+    padding: 2px 0;
+    margin-top: 20px;
+}
+
+nav ul li a.activo{
+    background-color: white;
+}
+
+
+
+h2{
+    text-align: center;
+    color: white;
+    font-weight: 400;
+}
+
+
+
+
+.parrafo{
+
+     width:auto;
+    height: 250px;
+    
+    text-align:center;
+    color: white;
+    font-style:italic;
+}
+
+
+.historia p{
+    font-size: 12px;
+}
+
+.personas{
+    display: flex;
+    justify-content: space-between;
+}
+
+.persona{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 18%;
+    text-align: center;
+    padding: 13px;
+    box-sizing: border-box;
+}
+
+.persona img{
+    border-radius: 50%;
+    max-width: 60%;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.persona h5, 
+.persona h6 {
+    margin: 0;
+    font-weight: normal;
+    color: green;
+}
+
+.persona h5{
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.persona h6{
+    font-size: 11px;
+    font-style: italic;
+}
+
+.persona p{
+    color: white;
+    font-size: 10px;
+}
+
+.Especialidad{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px 0;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.Especialidad .info h4{
+    color: white;
+    font-weight: 500;
+    font-style: italic;
+    border-bottom: 1px solid beige;
+    padding-bottom: 10px;
+}
+
+.Especialidad .info p{
+    color: white;
+    font-size: 13px;
+}
+
+.Especialidad img{
+    border-radius: 13px;
+    display: block;
+    max-width: row-reverse;
+}
+
+.Especialidad:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.contacto {
+    display: flex;
+    gap: 24px;
+}
+.contacto div {
+ width: 100%;
+}
+
+.datos p {
+    font-size: 14px;
+}
+.datos ul li {
+    color: white;
+    font-size: 13px;
+}
+.formulario p {
+    display: flex;
+}
+.formulario p label {
+    min-width: 80px;
+}
+.formulario p label {
+    display: flex;
+    align-items: center;
+}
+.formulario p:nth-child(4) {
+    align-items: start;
+}
+.formulario textarea {
+    resize: none;
+    height: 150px;
+}
+.formulario input[type="submit"] {
+    background: #6da9ed;
+    box-shadow: 0 0 10px rgba(252, 249, 249, 0.4);
+    color: white;
+    font-size: 16px;
+    padding: 6px 20px;
+    width: auto;
+    position: relative;
+    left: 5rem;
+    cursor: pointer;
+}
+.formulario input[type="submit"] :hover {
+    background-color: rgba(251, 251, 252, 0.267);
+}
+
+.holder p{
+    color: white;
+}
+.holder{
+    text-align: center;
+}
+/* Contenedor del carrusel */
+    .carrusel {
+      width: 80%;
+      max-width: 600px;
+      overflow: hidden;
+      position: relative;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Imágenes del carrusel */
+    .carrusel-imagenes {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      width: 300%;
+    }
+
+    .carrusel-imagenes img {
+      width: 100%;
+      display: block;
+    }
+
+    /* Botones de navegación */
+    .carrusel-botones {
+      position: absolute;
+      top: 50%;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+    }
+
+    .carrusel-botones button {
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+
+    .carrusel-botones button:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    /* Puntos de navegación */
+    .carrusel-puntos {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 5px;
+    }
+
+    .carrusel-puntos span {
+      width: 10px;
+      height: 10px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .carrusel-puntos .activo {
+      background-color: white;
+    }
+
+
